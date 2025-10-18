@@ -1,12 +1,62 @@
-# React + Vite
+# React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React Todo App** built with **React hooks** (`useState`) featuring:
 
-Currently, two official plugins are available:
+- Add todos
+- Delete todos
+- Edit todos
+- Mark todos as done
+- Keyboard support (Enter key to add)
+- Modern design and animations
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🎨 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ✅ **Add Todo**: Type in the input and click ADD (or press Enter).  
+- ✅ **Delete Todo**: Remove individual todos easily.  
+- ✅ **Edit Todo**: Click EDIT to change an existing todo.  
+- ✅ **Mark as Done**: Use the checkbox to toggle completion.  
+- ✅ **Animations & Design**: Smooth fade-in for todos, strikethrough for completed, and slide-out for delete.
+
+---
+
+## 📸 Screenshots
+
+![Todo App Screenshot](screenshots/todo-app.png)
+
+---
+
+## ⚡ How to Run Locally
+
+1. Clone the repo:
+```bash
+git clone https://github.com/gihankesar/react-todo-app.git
+```
+2. Go into the project directory:
+```
+cd react-todo-app
+```
+3. Install dependencies:
+```
+npm install
+```
+4. Start the app:
+```
+npm start
+```
+Open http://localhost:3000 to view it in the browser.
+
+💻 Tech Stack
+
+React
+
+HTML / CSS
+
+JavaScript (ES6+)
+
+✨ Author
+
+Gihan Kesara
+GitHub Profile https://github.com/gihankesar
+
